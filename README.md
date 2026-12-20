@@ -1,19 +1,19 @@
 # CS-210-Project-Portfolio
 
-> Summarize the project and what problem it was solving.
+- Summarize the project and what problem it was solving.
 This project is designed to analyze a log of a The Corner Grocer's daily log of purchases at their store. It has three core features: return the quantity of a specified item, display a list of each unique item and the amount of times it's seen in the log, display a list of each unique item and the amount of times it's seen in the log but in the form of a histogram.
 
-> What did you do particularly well?
+- What did you do particularly well?
 During this project something that I did well was making sure the code was not redundant and that the code was broken into functions so the code was reusable, like the helper function that was the main logic behind the nodes in the menu options two and three making the display of each unique items. This was more efficient than rewriting the code into the two different functions. Another thing that I thought I did well was including failsafes for the user input to ensure the user didn't enter unexpected values that would yield unexpected answers to the user.
 
-> Where could you enhance your code? How would these improvements make your code more efficient, secure, and so on?
+- Where could you enhance your code? How would these improvements make your code more efficient, secure, and so on?
 Something that could have helped improve my code was the use of maps instead of writing a separate node class with a linked list. Maps would have been more direct about storing the items (keys), and the amount of times seen in the list (value). This would have had less code overall to create the data structure. This would introduce less possible bugs in the code. I decided to not use this in my project as I was not fully familiar with the data structure and how I would want to incorporate that into my project. 
 
-> Which pieces of the code did you find most challenging to write, and how did you overcome this? What tools or resources are you adding to your support network?
+- Which pieces of the code did you find most challenging to write, and how did you overcome this? What tools or resources are you adding to your support network?
 I thought the most challenging code to write was the code for the node class and how it linked together. Using pointers is often challenging for me as I don't know when it's best to dereference the pointer or what it's pointing to exactly. It's a lot of information to keep track of without anything tangible in the code to see the destination of the pointers. To overcome this I had to manually write how the code was working from each line of code, specifically what was the intended target of the pointers. Additionally I relied heavily on the CS 210 Zybooks resources on classes and pointers to help ensure I was creating the node class correctly. 
 
-> What skills from this project will be particularly transferable to other projects or course work?
+- What skills from this project will be particularly transferable to other projects or course work?
 This project worked with input files like reading the input text file, and working with creating an output file in the format ".dat". This is a transferrable skill as many times corporations work with large data sets and having code analyze the sql database would likely be similar to the skills of analyzing one file. The project requirements were also very loose with general features needed but the structure up to each person. This made me have to analyze the project requirements and try to find the best possible solution myself rather than rely on what data structure was in the instructions.
 
-> How did you make this program maintainable, readable, and adaptable?
+- How did you make this program maintainable, readable, and adaptable?
 In an attempt to keep the code maintainable and readable I made made the code very modular. The node class included made it easy to incorporate additional functions, or variables to keep track of new information from the items and purchase log. There were comments throughout the code to break down the purpose of the following code. I added the general information that I believed was relevant to someone visiting the code for the first time or when I revisit the code myself. The code could easily be changed as a lot of the code is in functions so any adjustments would be isolated to each individual function. 
